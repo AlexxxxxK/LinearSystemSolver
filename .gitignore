@@ -1,0 +1,26 @@
+
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.pdb
+*.ilk
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+
+# Build directories
+obj/*
+!obj/.gitkeep
+
+lib/*
+!lib/.gitkeep
